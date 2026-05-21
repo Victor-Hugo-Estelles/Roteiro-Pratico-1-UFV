@@ -1,2 +1,2 @@
 # Roteiro-Pratico-1-UFV
-Nesse repositório se encontram as atividades do primeiro roteiro pratico da disciplina fundamentos de programação do curso Sistemas de Informação ofertado pela  Universidade Federal de Viçosa 
+Nesse repositório se encontram as atividades do primeiro roteiro pratico da disciplina fundamentos de programação do curso Sistemas de Informação ofertado pela  Universidade Federal de Viçosa. Os códigos os quais aqui são encontrados foram utilizados para estudo e compreensão da linguagem C, em especial estruturas de decisão e conceitos básicos como entrada, leitura e saída, além de operações básicas como media, soma, subtração e calculos de área de determinadas figuras.
